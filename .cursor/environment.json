@@ -1,0 +1,17 @@
+{
+  "name": "0xnirlin profile README",
+  "install": "python3 -m pip install --user -r requirements.txt",
+  "terminals": [
+    {
+      "name": "readme-preview",
+      "command": "python3 scripts/preview.py",
+      "description": "Serves a live GitHub-styled preview of README.md on port 8000."
+    }
+  ],
+  "ports": [
+    {
+      "name": "readme preview",
+      "port": 8000
+    }
+  ]
+}
